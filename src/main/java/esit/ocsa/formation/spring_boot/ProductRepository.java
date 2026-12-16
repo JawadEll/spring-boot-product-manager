@@ -1,5 +1,6 @@
 package esit.ocsa.formation.spring_boot;
 
+import esit.ocsa.formation.spring_boot.model.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
@@ -10,5 +11,6 @@ import org.springframework.stereotype.Repository;
 
 /// interface hérite du JpaRepository 'interface gennerique'
 public interface ProductRepository extends JpaRepository<Product,Long> {
+
 
 }
